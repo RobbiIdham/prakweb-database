@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.78.0"
+  },
+  "name": "prakweb-database",
+  "version": "1.0.0",
+  "description": "",
+  "main": "supabaseClient.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RobbiIdham/prakweb-database.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RobbiIdham/prakweb-database/issues"
+  },
+  "homepage": "https://github.com/RobbiIdham/prakweb-database#readme"
+}
